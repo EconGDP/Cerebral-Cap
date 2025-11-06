@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerebral Capital - Transform Protection Into Prosperity</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-navy: #0A2540;
+            --accent-gold: #D4AF37;
+            --light-gold: #F5E6D3;
+            --white: #FFFFFF;
+            --light-gray: #F8F9FA;
+            --text-dark: #1A1A1A;
+            --text-medium: #4A4A4A;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            background: var(--white);
+            padding: 1.5rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-navy);
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: var(--accent-gold);
+        }
+
+        .header-cta {
+            background: var(--accent-gold);
+            color: var(--primary-navy);
+            padding: 0.9rem 2rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .header-cta:hover {
+            background: var(--primary-navy);
+            color: var(--accent-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-navy) 0%, #1a3a5c 100%);
+            color: var(--white);
+            padding: 140px 5% 100px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1));
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+
+        .hero-text .highlight {
+            color: var(--accent-gold);
+        }
+
+        .hero-text p {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.6;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent-gold);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin-top: 0.5rem;
+        }
+
+        .hero-form {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .hero-form h3 {
+            color: var(--primary-navy);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-form p {
+            color: var(--text-medium);
+            margin-bottom: 2rem;
+            font-size: 1rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #E0E0E0;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--accent-gold);
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: var(--accent-gold);
+            color: var(--primary-navy);
+            padding: 1.2rem;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background: var(--primary-navy);
+            color: var(--accent-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3);
+        }
+
+        .privacy-note {
+            font-size: 0.75rem;
+            color: var(--text-medium);
+            margin-top: 1rem;
+            text-align: center;
+        }
+
+        /* Value Proposition Section */
+        .value-prop {
+            padding: 100px 5%;
+            background: var(--white);
+        }
+
+        .value-prop-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            color: var(--primary-navy);
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+
+        .section-subtitle {
+            font-size: 1.3rem;
+            color: var(--text-medium);
+            margin-bottom: 4rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .value-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .value-card {
+            background: var(--light-gray);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .value-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--accent-gold);
+            border-radius: 12px 12px 0 0;
+        }
+
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        .value-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .value-card h3 {
+            font-size: 1.6rem;
+            color: var(--primary-navy);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .value-card p {
+            color: var(--text-medium);
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        /* Wealth Journey Section */
+        .wealth-journey {
+            padding: 100px 5%;
+            background: linear-gradient(135deg, var(--light-gold) 0%, var(--white) 100%);
+        }
+
+        .journey-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .journey-intro {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+
+        .journey-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            position: relative;
+        }
+
+        .journey-steps::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 10%;
+            right: 10%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-gold), var(--primary-navy));
+            z-index: 0;
+        }
+
+        .journey-step {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background: var(--accent-gold);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 800;
+            margin: 0 auto 1.5rem;
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .journey-step h4 {
+            font-size: 1.3rem;
+            color: var(--primary-navy);
+            margin-bottom: 0.8rem;
+            font-weight: 700;
+        }
+
+        .journey-step p {
+            color: var(--text-medium);
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        /* Products Section */
+        .products {
+            padding: 100px 5%;
+            background: var(--white);
+        }
+
+        .products-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .product-card {
+            background: linear-gradient(135deg, var(--primary-navy) 0%, #2a4a6c 100%);
+            color: var(--white);
+            padding: 3rem;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-card::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .product-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            position: relative;
+            z-index: 1;
+        }
+
+        .product-card .product-tagline {
+            color: var(--accent-gold);
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            position: relative;
+            z-index: 1;
+        }
+
+        .product-features {
+            list-style: none;
+            margin-top: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .product-features li {
+            padding: 0.8rem 0;
+            padding-left: 2rem;
+            position: relative;
+            font-size: 1.05rem;
+            line-height: 1.5;
+        }
+
+        .product-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent-gold);
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        .product-cta {
+            margin-top: 2rem;
+            display: inline-block;
+            background: var(--accent-gold);
+            color: var(--primary-navy);
+            padding: 1rem 2rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        .product-cta:hover {
+            background: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 255, 255, 0.2);
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 100px 5%;
+            background: var(--light-gray);
+        }
+
+        .testimonials-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            position: relative;
+        }
+
+        .quote-icon {
+            font-size: 4rem;
+            color: var(--accent-gold);
+            opacity: 0.3;
+            position: absolute;
+            top: 20px;
+            right: 30px;
+        }
+
+        .testimonial-text {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: var(--text-dark);
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--accent-gold), var(--primary-navy));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+
+        .author-info h5 {
+            color: var(--primary-navy);
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+
+        .author-info p {
+            color: var(--text-medium);
+            font-size: 0.9rem;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 5%;
+            background: linear-gradient(135deg, var(--primary-navy) 0%, #1a3a5c 100%);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .cta-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .cta-content h2 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+
+        .cta-content p {
+            font-size: 1.4rem;
+            margin-bottom: 3rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-btn-primary {
+            background: var(--accent-gold);
+            color: var(--primary-navy);
+            padding: 1.3rem 3rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+
+        .cta-btn-primary:hover {
+            background: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        }
+
+        .cta-btn-secondary {
+            background: transparent;
+            color: var(--white);
+            padding: 1.3rem 3rem;
+            border: 2px solid var(--white);
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+
+        .cta-btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary-navy);
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-navy);
+            color: var(--white);
+            padding: 60px 5% 30px;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-about h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--accent-gold);
+        }
+
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-section h4 {
+            color: var(--accent-gold);
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-gold);
+        }
+
+        .footer-contact p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-contact a {
+            color: var(--accent-gold);
+            text-decoration: none;
+        }
+
+        .footer-contact a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-form {
+                max-width: 600px;
+                margin: 0 auto;
+            }
+
+            .value-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .journey-steps {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .journey-steps::before {
+                display: none;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .hero-stats {
+                grid-template-columns: 1fr;
+            }
+
+            .journey-steps {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .header-cta {
+                padding: 0.7rem 1.5rem;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                Cerebral<span>Capital</span>
+            </div>
+            <a href="#contact-form" class="header-cta">Start Your Journey</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Transform Protection Into <span class="highlight">Prosperity</span></h1>
+                <p>Where the top 1% prepare for the unexpected while building unstoppable wealth. Your journey from financial security to generational prosperity starts here.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">$2.4B+</span>
+                        <span class="stat-label">Assets Under Management</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15,000+</span>
+                        <span class="stat-label">Wealth Builders</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Client Retention</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-form" id="contact-form">
+                <h3>Begin Your Wealth Transformation</h3>
+                <p>Get your personalized financial strategy in 24 hours</p>
+                <form action="mailto:information@cerebralcapital.com" method="post" enctype="text/plain">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Smith">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567">
+                    </div>
+                    <div class="form-group">
+                        <label for="interest">I'm Interested In</label>
+                        <select id="interest" name="interest" required>
+                            <option value="">Select an option</option>
+                            <option value="wealth-life">Wealth-Building Life Insurance</option>
+                            <option value="investment">Investment Solutions</option>
+                            <option value="retirement">Retirement Planning</option>
+                            <option value="estate">Estate Planning</option>
+                            <option value="full-suite">Complete Financial Suite</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="submit-btn">Get My Custom Strategy</button>
+                    <p class="privacy-note">Your information is secure and will never be shared with third parties.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition Section -->
+    <section class="value-prop">
+        <div class="value-prop-content">
+            <h2 class="section-title">The Cerebral Capital Difference</h2>
+            <p class="section-subtitle">We don't just protect your family. We architect your ascent to the top 1%.</p>
+
+            <div class="value-cards">
+                <div class="value-card">
+                    <div class="value-icon">🛡️</div>
+                    <h3>Protection Meets Growth</h3>
+                    <p>Life insurance that doesn't just safeguard—it compounds. While traditional policies pay out only at death, our wealth-building products create tax-advantaged growth during your lifetime.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">📈</div>
+                    <h3>Elite Investment Access</h3>
+                    <p>The same financial instruments used by billionaires and institutions. Whole life policies, indexed universal life, private placement insurance—strategies that turn premiums into perpetual wealth machines.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">🎯</div>
+                    <h3>Strategic Tax Optimization</h3>
+                    <p>Leverage tax-deferred growth, tax-free loans, and estate tax elimination strategies. What the wealthy know: it's not what you earn, it's what you keep and how it multiplies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wealth Journey Section -->
+    <section class="wealth-journey">
+        <div class="journey-content">
+            <div class="journey-intro">
+                <h2 class="section-title">Your Path to the 1%</h2>
+                <p class="section-subtitle">Four strategic pillars that transform ordinary earners into extraordinary wealth builders</p>
+            </div>
+
+            <div class="journey-steps">
+                <div class="journey-step">
+                    <div class="step-number">1</div>
+                    <h4>Protect Your Foundation</h4>
+                    <p>Secure comprehensive coverage that shields your family from catastrophic loss while laying the groundwork for wealth accumulation.</p>
+                </div>
+
+                <div class="journey-step">
+                    <div class="step-number">2</div>
+                    <h4>Build Cash Value</h4>
+                    <p>Deploy premium dollars into tax-advantaged vehicles that grow predictably, offering liquidity and leverage when opportunities arise.</p>
+                </div>
+
+                <div class="journey-step">
+                    <div class="step-number">3</div>
+                    <h4>Maximize Returns</h4>
+                    <p>Access elite investment products: real estate syndicates, private equity, and dividend-producing assets that compound exponentially.</p>
+                </div>
+
+                <div class="journey-step">
+                    <div class="step-number">4</div>
+                    <h4>Transfer Wealth</h4>
+                    <p>Create a lasting legacy through strategic estate planning that minimizes taxes and maximizes intergenerational prosperity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="products-content">
+            <h2 class="section-title">Our Financial Arsenal</h2>
+            <p class="section-subtitle">Premium products designed for those who refuse to settle for average returns</p>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <h3>Infinite Banking System</h3>
+                    <p class="product-tagline">Become Your Own Bank</p>
+                    <ul class="product-features">
+                        <li>Overfunded whole life policies with guaranteed cash value growth</li>
+                        <li>Tax-free policy loans to fund investments, businesses, or real estate</li>
+                        <li>Death benefit protection while building a personal financial institution</li>
+                        <li>Uninterrupted compound interest—even while borrowing</li>
+                        <li>Asset protection from creditors and lawsuits</li>
+                    </ul>
+                    <a href="#contact-form" class="product-cta">Explore This Strategy</a>
+                </div>
+
+                <div class="product-card">
+                    <h3>Indexed Universal Life</h3>
+                    <p class="product-tagline">Market Upside, Zero Downside</p>
+                    <ul class="product-features">
+                        <li>Cash value linked to market indices (S&P 500, NASDAQ)</li>
+                        <li>Participate in market gains with 0% floor protection</li>
+                        <li>Tax-free retirement income through strategic distributions</li>
+                        <li>Flexible premiums that adapt to your cash flow</li>
+                        <li>Living benefits for chronic, critical, or terminal illness</li>
+                    </ul>
+                    <a href="#contact-form" class="product-cta">Explore This Strategy</a>
+                </div>
+
+                <div class="product-card">
+                    <h3>Premium Financing</h3>
+                    <p class="product-tagline">Ultra-High Net Worth Strategy</p>
+                    <ul class="product-features">
+                        <li>Finance large life insurance policies with institutional capital</li>
+                        <li>Preserve liquidity while securing massive death benefits</li>
+                        <li>Estate tax elimination for multi-million dollar estates</li>
+                        <li>Leverage other people's money to build your legacy</li>
+                        <li>Sophisticated arbitrage strategies for maximum efficiency</li>
+                    </ul>
+                    <a href="#contact-form" class="product-cta">Explore This Strategy</a>
+                </div>
+
+                <div class="product-card">
+                    <h3>Wealth Management Suite</h3>
+                    <p class="product-tagline">Complete Financial Ecosystem</p>
+                    <ul class="product-features">
+                        <li>Diversified investment portfolios with institutional pricing</li>
+                        <li>Tax-loss harvesting and strategic rebalancing</li>
+                        <li>Private placement variable annuities (PPVAs)</li>
+                        <li>Real estate investment trusts and syndications</li>
+                        <li>Comprehensive retirement and succession planning</li>
+                    </ul>
+                    <a href="#contact-form" class="product-cta">Explore This Strategy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="testimonials-content">
+            <h2 class="section-title">Success Stories</h2>
+            <p class="section-subtitle">Real wealth builders, real transformations</p>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">"I thought life insurance was just death insurance. Cerebral Capital showed me how to use it as a tax-free savings vehicle and personal line of credit. Five years later, I've financed two rental properties using policy loans and my family is protected with $2M in coverage."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <h5>Marcus Rodriguez</h5>
+                            <p>Real Estate Investor</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">"After losing my father suddenly, I knew I needed protection. But Cerebral Capital went beyond—they built a comprehensive strategy that covers my family, funds my daughter's education, and creates tax-free retirement income. This is wealth building disguised as insurance."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SA</div>
+                        <div class="author-info">
+                            <h5>Sarah Anderson</h5>
+                            <p>Corporate Executive</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">"The indexed universal life policy has been a game changer. My cash value has grown by 9% annually without market risk, I have access to funds for business opportunities, and my estate will pass tax-free to my children. This is how the wealthy think."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JK</div>
+                        <div class="author-info">
+                            <h5>James Kim</h5>
+                            <p>Business Owner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Think Like the 1%?</h2>
+            <p>Most people prepare for catastrophe. Elite investors prepare for catastrophe while building unstoppable wealth. Which will you choose?</p>
+            
+            <div class="cta-buttons">
+                <a href="#contact-form" class="cta-btn-primary">Schedule Strategy Session</a>
+                <a href="mailto:information@cerebralcapital.com" class="cta-btn-secondary">Email Our Team</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-about">
+                <h3>CerebralCapital</h3>
+                <p>We believe financial sustainability isn't about luck—it's about strategy, discipline, and accessing the same tools used by the wealthiest 1%. Let us show you the path.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Products</h4>
+                <ul class="footer-links">
+                    <li><a href="#products">Life Insurance</a></li>
+                    <li><a href="#products">Investment Solutions</a></li>
+                    <li><a href="#products">Retirement Planning</a></li>
+                    <li><a href="#products">Estate Planning</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="#wealth-journey">Wealth Building Guide</a></li>
+                    <li><a href="#testimonials">Client Stories</a></li>
+                    <li><a href="#value-prop">Why Cerebral Capital</a></li>
+                    <li><a href="#contact-form">Get Started</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section footer-contact">
+                <h4>Contact</h4>
+                <p><strong>Email:</strong></p>
+                <p><a href="mailto:information@cerebralcapital.com">information@cerebralcapital.com</a></p>
+                <p style="margin-top: 1.5rem;"><strong>Business Hours:</strong></p>
+                <p>Monday - Friday: 8am - 7pm<br>Saturday: 9am - 4pm</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Cerebral Capital. All rights reserved. | Life insurance products and investment services offered through licensed representatives.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.8rem;">Securities and advisory services offered through licensed professionals. Life insurance products are issued by insurance carriers and are subject to underwriting approval. Investment products are not FDIC insured, may lose value, and are not bank guaranteed.</p>
+        </div>
+    </footer>
+</body>
+</html>
